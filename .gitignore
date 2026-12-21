@@ -1,0 +1,5 @@
+#airports.csv file from OurAirports
+airports.csv
+
+#to filter airports.csv and prepare for use by program
+airports_cleaner.py
