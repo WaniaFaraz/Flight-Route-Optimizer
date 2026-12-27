@@ -1,5 +1,12 @@
 #airports.csv file from OurAirports
 airports.csv
 
-#to filter airports.csv and prepare for use by program
-airports_cleaner.py
+# --- Python ---
+.venv/
+__pycache__/
+.pytest_cache/
+#to filter airports.csv to include only medium and large airports
+airports_cleaner.py 
+
+# --- Java ---
+# --- React/node modules ---
