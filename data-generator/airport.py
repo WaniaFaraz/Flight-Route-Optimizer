@@ -9,11 +9,11 @@ from math import sqrt
 
 @dataclass
 class Airport:
-    airport_code: str #unique airport code
-    airport_name: str #full name of airport
-    airport_city: str #city where airport is located
-    airport_type: str #medium_airport or large_airport (consistent with OurAirports csv)
-    latitude: int     #latitude of airport (coordinates)
+    IATA_code: str #unique airport code
+    name: str #full name of airport
+    city: str #city where airport is located
+    type: str #medium_airport or large_airport (consistent with OurAirports csv)
+    latitude: float     #latitude of airport (coordinates)
     longitude: float    #longitude of airport (coordinates)
 
     def haversine_distance(self, other_airport):
@@ -36,7 +36,7 @@ class Airport:
         for_root = pow(sin_latitudes, 2) + (cos_lat_product * pow(sin_longitudes, 2))
         root = sqrt(for_root)
         distance = 2*r*asin(root)
-        return distance
+        return round(distance, 2)
 
 
     
